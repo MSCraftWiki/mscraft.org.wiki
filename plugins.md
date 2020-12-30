@@ -39,6 +39,10 @@ Holy crap there's more? You bet your sweet rear end there is. Let's begin the li
 5. mcMMO
 
    RuneScape, but Minecraft. Use the /mcstats command to take a look at your skill info, and you can use the skillname command, i.e. /fishing, to get more information about a specific skill and the skill's abilities.
+  
+6. VeinMiner
+
+   Hold shift while mining to mine the entire ore vein.
    
 ### Admin Plugins
 
