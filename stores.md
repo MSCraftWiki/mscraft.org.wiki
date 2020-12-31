@@ -244,7 +244,7 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
    **About:**
    **Prices:**
 
-###35. ?
+### 35. ?
 
    **Owner:**
    **About:**
