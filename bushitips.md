@@ -3,6 +3,10 @@
 
 Minecraft is good. Like, *really good*. But it can be better. Ironically enough, Vanilla Minecraft is better with mods. These are the mods I use in my day-to-day gameplay. I should note that these mods do *not* give you an advantage over everybody else, but they're more tweaks that you never knew you couldn't live without.
 
+## MultiMC
+
+I use [MultiMC, found here](https://multimc.org/), it makes setting up instances a breeze.
+
 ## The Mods
 
 0. [Forge Mod Loader](https://files.minecraftforge.net/)
