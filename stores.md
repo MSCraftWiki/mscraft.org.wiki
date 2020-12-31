@@ -3,13 +3,18 @@
 
 The MSCraft server features a lovely spawn plaza with player-owned shops to suit all of your shopping needs. This list will be updated with store information as stores are built and set up.
 
+- [Map](#map)
+- [Stores](#stores)
+- [Tenement](#tenement)
+- [Decoration](#decoration)
+
 ## Map
 
 ------
 
 ```
 +--+--+--+--+--+
-| [1]| [2]| [3]| 4| 5|
+| 1| 2| 3| 4| 5|
 +--+--+--+--+--+--+
 | 6| 7| 8| 9|T1|10|
 +--+--+--+==|  |--+
@@ -26,6 +31,7 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 ```
 
 ## Stores
+------
 
 0. == denotes the road on which players spawn on.
 
@@ -238,10 +244,14 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
    **About:**
    **Prices:**
 
-35. ### ?
+###35. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
+## Tenement
+------
 
+## Decoration
+------
