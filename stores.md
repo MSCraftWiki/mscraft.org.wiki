@@ -39,12 +39,13 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 
    **Owner:** Bushi
    **About:**
-   Feeling down? Need some liquor? Bushi's Brew Bastion stocks all the latest and greatest in small-batch brews! We rotate our stock every so often, so we may have Beer, Whiskey, Mead, or Vodka in stock! Please be courteous and drop empty bottles in the bottle return outside the store.
+   Feeling down? Need some liquor? Bushi's Brew Bastion stocks all the latest and greatest in small-batch brews! We rotate our stock every so often, so we may have Beer, Whiskey, Mead, or Vodka in stock! Please be courteous and drop empty bottles in the bottle return outside the store. You can also buy Bushi's handwritten brewing guide, if you're keen on homebrewing!
    **Prices:**
-   Beer		$3.30
-   Whiskey	$3.30
-   Mead		$3.30
-   Vodka	$3.30
+   Beer				$3.30
+   Whiskey			$3.30
+   Mead				$3.30
+   Vodka			$3.30
+   Brewing, Vol. 1 $25.00
    
 ### 2.  ?
 
