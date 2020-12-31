@@ -16,6 +16,12 @@ Holy crap there's more? You bet your sweet rear end there is. Let's begin the li
 
    If you have two slabs that don't combine to create a new block, (e.g. not stone brick slabs, which make a block of chiseled stone bricks), put them above eachother in the 2x2 crafting table to turn them into the full block, no more extra slabs!
    
+4. **Shiny Blackstone**
+
+   Gild-it-Yourself Blackstone!
+   
+   ![GIY Blackstone](https://i.imgur.com/phAdSfo.png)
+   
 ## Plugins coded by other authors:
 
 1. CropClick
@@ -43,6 +49,10 @@ Holy crap there's more? You bet your sweet rear end there is. Let's begin the li
 6. VeinMiner
 
    Hold shift while mining to mine the entire ore vein.
+   
+7.	Chest Shop
+
+   See the Chest Shop wiki in the description of [Chest Shop's Bukkit page](https://dev.bukkit.org/projects/chestshop#title-1-1).
    
 ### Admin Plugins
 
