@@ -42,217 +42,294 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 ### 1.  Bushi's Brew Bastion
 
    **Owner:** Bushi
+
    **About:**
+
    Feeling down? Need some liquor? Bushi's Brew Bastion stocks all the latest and greatest in small-batch brews! We rotate our stock every so often, so we may have Beer, Whiskey, Mead, or Vodka in stock! Please be courteous and drop empty bottles in the bottle return outside the store. You can also buy Bushi's handwritten brewing guide, if you're keen on homebrewing!
+
    **Prices:**
+
    Beer				$3.30
+
    Whiskey			$3.30
+
    Mead				$3.30
+
    Vodka			$3.30
-   Brewing, Vol. 1 $25.00
+
+   Brewing, Vol. 1              $25.00
    
 ### 2.  ?
 
    **Owner:** Luna
+
    **About:**
+
    **Prices:**
+
    
 ### 3.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 4.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 5.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 6.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 7.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 8.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 9.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 10.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 11.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 12.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 13.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 14.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 15.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 16.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 17.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 18.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 19.  ?
 
    **Owner:** T3chnetium
+
    **About:**
+
    **Prices:**
 
 ### 20.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 21.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 22.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 23.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 24.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 25.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 26.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 27.  ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 28. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 29. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 30. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 31. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 32. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 33. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 34. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ### 35. ?
 
    **Owner:**
+
    **About:**
+
    **Prices:**
 
 ## Tenement
