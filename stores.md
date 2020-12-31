@@ -18,9 +18,9 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 +----+----+----+----+----+----+
 |  6 |  7 |  8 |  9 | T1 | 10 |
 +----+----+----+====|    |----+
-| 11 | 12 | 13 | 14 | T2 | 15 |
-+----+----+----+----+----+----+
-| 16 | 17 | 18 | 19 | 20 | 21 |
+| 11 | 12 | 13 | 14 | T2 | 15 |----+
++----+----+----+----+----+----+ NC |
+| 16 | 17 | 18 | 19 | 20 | 21 |----+
 +----+----+----+----+----+----+
 | 22 | 23 | 24 | 25 | 26 | 27 |
 +----+----+----+----+----+----+
@@ -33,7 +33,11 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 ## Stores
 ------
 
-### 0. == denotes the road on which players spawn on.
+### 0.
+
+   == denotes the road on which players spawn on.
+
+   NC is Nook's Cranny, where you can buy a plot ticket to redeem via an admin!
 
 ### 1.  Bushi's Brew Bastion
 
