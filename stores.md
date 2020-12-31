@@ -13,29 +13,29 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 ------
 
 ```
-+--+--+--+--+--+
-| 1| 2| 3| 4| 5|
-+--+--+--+--+--+--+
-| 6| 7| 8| 9|T1|10|
-+--+--+--+==|  |--+
-|11|12|13|14|T2|15|
-+--+--+--+--+--+--+
-|16|17|18|19|20|21|
-+--+--+--+--+--+--+
-|22|23|24|25|26|27|
-+--+--+--+--+--+--+
-|28|29|30|31|32|33|
-+--+--+--+--+--+--+
-|D1|34|D2|D3|35|D4|
-+--+--+--+--+--+--+
++----+----+----+----+----+
+|  1 |  2 |  3 |  4 |  5 |
++----+----+----+----+----+----+
+|  6 |  7 |  8 |  9 | T1 | 10 |
++----+----+----+====|    |----+
+| 11 | 12 | 13 | 14 | T2 | 15 |
++----+----+----+----+----+----+
+| 16 | 17 | 18 | 19 | 20 | 21 |
++----+----+----+----+----+----+
+| 22 | 23 | 24 | 25 | 26 | 27 |
++----+----+----+----+----+----+
+| 28 | 29 | 30 | 31 | 32 | 33 |
++----+----+----+----+----+----+
+| D1 | 34 | D2 | D3 | 35 | D4 |
++----+----+----+----+----+----+
 ```
 
 ## Stores
 ------
 
-0. == denotes the road on which players spawn on.
+### 0. == denotes the road on which players spawn on.
 
-1. ### Bushi's Brew Bastion
+### 1.  Bushi's Brew Bastion
 
    **Owner:** Bushi
    **About:**
@@ -46,199 +46,199 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
    Mead		$3.30
    Vodka	$3.30
    
-2. ### ?
+### 2.  ?
 
    **Owner:** Luna
    **About:**
    **Prices:**
    
-3. ### ?
+### 3.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-4. ### ?
+### 4.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-5. ### ?
+### 5.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-6. ### ?
+### 6.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-7. ### ?
+### 7.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-8. ### ?
+### 8.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-9. ### ?
+### 9.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-10. ### ?
+### 10.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-11. ### ?
+### 11.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-12. ### ?
+### 12.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-13. ### ?
+### 13.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-14. ### ?
+### 14.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-15. ### ?
+### 15.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-16. ### ?
+### 16.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-17. ### ?
+### 17.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-18. ### ?
+### 18.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-19. ### ?
+### 19.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-20. ### ?
+### 20.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-21. ### ?
+### 21.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-22. ### ?
+### 22.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-23. ### ?
+### 23.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-24. ### ?
+### 24.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-25. ### ?
+### 25.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-26. ### ?
+### 26.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-27. ### ?
+### 27.  ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-28. ### ?
+### 28. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-29. ### ?
+### 29. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-30. ### ?
+### 30. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-31. ### ?
+### 31. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-32. ### ?
+### 32. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-33. ### ?
+### 33. ?
 
    **Owner:**
    **About:**
    **Prices:**
 
-34. ### ?
+### 34. ?
 
    **Owner:**
    **About:**
