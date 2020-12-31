@@ -155,7 +155,7 @@ The MSCraft server features a lovely spawn plaza with player-owned shops to suit
 
 ### 19.  ?
 
-   **Owner:**
+   **Owner:** T3chnetium
    **About:**
    **Prices:**
 
