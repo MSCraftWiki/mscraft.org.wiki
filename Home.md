@@ -4,3 +4,4 @@ Welcome! The MSCraft Server is owned by @lunaqq#6284 and maintained by @bushtail
 
 -	[Server Rules](https://github.com/mscminecraft/minecraft/wiki/rules)
 -	[Installing All of Fabric 3 With MultiMC](https://github.com/mscminecraft/minecraft/wiki/multimc)
+-	[Installing All of Fabric 3 With CurseForge](https://github.com/mscminecraft/minecraft/wiki/curseforge)
