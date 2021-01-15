@@ -7,5 +7,4 @@
 5. Navigate to "Import from zip"
 6. Press the "Browse" button and navigate to the Valhelsia zip file you downloaded in step 3.
 7. Optionally download OptiFine from [here](https://optifine.net/downloads) and install using the "Edit Instance" dialog.
-8. Ask either Luna or Bushi to be whitelisted to the server, as our whitelist has been reset.
-9. Join the server using the link twomad.mcs.lol
+8. Join the server using the link twomad.mcs.lol
