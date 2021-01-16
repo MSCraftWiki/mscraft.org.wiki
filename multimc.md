@@ -1,4 +1,4 @@
-# Installing All of Fabric 3 With MultiMC
+# Installing MSCraft With MultiMC
 
 1. Download MultiMC from the link [here](https://multimc.org).
 2. Set up MultiMC by logging in and changing settings to your liking.
