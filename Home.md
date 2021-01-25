@@ -7,7 +7,8 @@ Welcome! The MSCraft Server is a project by @lunaqq#6284, @bushtail#0420, and @C
 The server resource pack will not replace any client-side resource packs, but it is necessary for certain modded blocks and items to render properly. Otherwise, fir trees may have note block trunks, among other issues.
 
 Compared to a 100% vanilla server, we feature:
-* Dozens upon dozens of miscellaneous balance changes, tweaks, bug fixes, and improvements. Want the full list?: <PLACEHOLDER>
+* Dozens upon dozens of miscellaneous balance changes, tweaks, bug fixes, and improvements. Want the full list?: 
+[All Server Tweaks](https://github.com/mscminecraft/minecraft/wiki/Server-Tweaks)
 * Massively overhauled cave generation that gets more crazy the lower down you go, including cave biomes.
 * Dozens of new interesting biomes with custom generation, from cloud-high cliffs to rolling hills to autumnal woods to the iconic fir forests.
 * Overhauled biome-specific mineshafts that contain surface openings, workstation cellars, ore deposits at the ends of tunnels, multiple levels of elevation with ladders, abandoned mining outposts, and more.
